@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Calvex Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="noise-overlay">
+  <div id="loading-screen" class="loading-screen"><div class="loading-logo">CALVEX STUDIO</div><div class="loading-bar"><div class="loading-bar-fill"></div></div></div>
+
+  <nav id="main-nav" class="nav nav-transparent">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo"><svg class="logo-icon" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle; margin-right: 10px; filter: drop-shadow(0 2px 8px rgba(99,102,241,0.35));"><path d="M16 2L30 10V22L16 30L2 22V10L16 2Z" fill="url(#logo-grad-1)" fill-opacity="0.15" stroke="url(#logo-grad-1)" stroke-width="2" stroke-linejoin="round"/><path d="M16 8L24 12.5V21.5L16 26L8 21.5V12.5L16 8Z" fill="url(#logo-grad-2)" stroke="url(#logo-grad-2)" stroke-width="1.5" stroke-linejoin="round"/><defs><linearGradient id="logo-grad-1" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="logo-grad-2" x1="8" y1="8" x2="24" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs></svg><span>CALVEX STUDIO</span></a>
+      <div class="nav-links">
+        <a href="../index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="blog.html">Blog</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary btn-small nav-cta">Book a Call</a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-overlay" id="mobile-overlay">
+    <a href="../index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </div>
+
+  <section style="background:var(--bg-primary);padding-top:calc(var(--nav-height) + 64px);padding-bottom:64px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">Contact</p>
+        <h1 class="text-h1" style="color:var(--text-primary);">Let's Talk About Your Project</h1>
+        <p class="text-body-lg" style="margin-top:16px;">Fill out the form below and we'll get back to you within 24 hours. Or book a call directly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-secondary">
+    <div class="container">
+      <div style="display:flex;gap:56px;flex-wrap:wrap;">
+        <div style="flex:1.5;min-width:300px;" class="reveal">
+          <div class="card">
+            <h2 class="text-h3" style="color:var(--text-primary);margin-bottom:24px;">Send a message</h2>
+            <form id="contact-form">
+              <div style="display:flex;gap:14px;flex-wrap:wrap;">
+                <div class="form-field" style="flex:1;min-width:200px;margin-bottom:14px;">
+                  <label>Name</label>
+                  <input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-field" style="flex:1;min-width:200px;margin-bottom:14px;">
+                  <label>Email</label>
+                  <input type="email" placeholder="you@company.com" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label>Company (optional)</label>
+                <input type="text" placeholder="Your company name">
+              </div>
+              <div class="form-field">
+                <label>What do you need help with?</label>
+                <select>
+                  <option value="">Select a service</option>
+                  <option value="web">Web Development</option>
+                  <option value="seo">SEO & Marketing</option>
+                  <option value="ai">AI Automation</option>
+                  <option value="app">App Development</option>
+                  <option value="branding">Branding & Design</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Budget range</label>
+                <select>
+                  <option value="">Select budget</option>
+                  <option value="199">$199 – $499</option>
+                  <option value="500">$500 – $1,200</option>
+                  <option value="1200">$1,200 – $3,000</option>
+                  <option value="custom">Custom / Not sure</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Tell us about your project</label>
+                <textarea placeholder="What are you looking to build or improve?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+            </form>
+          </div>
+        </div>
+        <div style="flex:1;min-width:280px;" class="reveal reveal-delay-1">
+          <h2 class="text-h3" style="color:var(--text-primary);margin-bottom:24px;">Other ways to reach us</h2>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="card" style="padding:18px;display:flex;align-items:center;gap:14px;">
+              <div style="width:36px;height:36px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);">Email</p>
+                <p class="text-small">calvexstudio@gmail.com</p>
+              </div>
+            </div>
+            <div class="card" style="padding:18px;display:flex;align-items:center;gap:14px;">
+              <div style="width:36px;height:36px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);">Phone (WhatsApp)</p>
+                <p class="text-small">+92 334 4010031</p>
+              </div>
+            </div>
+            <div class="card" style="padding:18px;display:flex;align-items:center;gap:14px;">
+              <div style="width:36px;height:36px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);">Location</p>
+                <p class="text-small">Lahore, Pakistan</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:24px;">
+            <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);margin-bottom:12px;">Follow us</p>
+            <div style="display:flex;gap:12px;">
+              <a href="#" style="width:36px;height:36px;border:1px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);transition:all 0.2s;" onmouseenter="this.style.borderColor='var(--accent)';this.style.color='var(--accent-light)'" onmouseleave="this.style.borderColor='var(--border)';this.style.color='var(--text-muted)'">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </a>
+              <a href="#" style="width:36px;height:36px;border:1px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);transition:all 0.2s;" onmouseenter="this.style.borderColor='var(--accent)';this.style.color='var(--accent-light)'" onmouseleave="this.style.borderColor='var(--border)';this.style.color='var(--text-muted)'">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-primary">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="text-h2" style="color:var(--text-primary);">Frequently Asked Questions</h2>
+      </div>
+      <div class="accordion" style="max-width:700px;margin:32px auto 0;">
+        <div class="accordion-item reveal">
+          <button class="accordion-header"><h3>How quickly can you start?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">Most projects start within 5-7 business days after our discovery call.</div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-1">
+          <button class="accordion-header"><h3>Do you offer ongoing support?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">Yes. All projects include post-launch support. We also offer monthly maintenance and growth plans.</div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-2">
+          <button class="accordion-header"><h3>What if I'm not sure what I need?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">That's exactly what our discovery call is for. We'll help you figure out the right approach.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><p class="footer-brand">CALVEX STUDIO</p><p class="footer-tagline">Digital solutions for growing businesses</p></div>
+      <div class="footer-links"><h4>Services</h4><a href="services.html">Web Dev</a><a href="services.html">SEO</a><a href="services.html">AI Automation</a><a href="services.html">Branding</a></div>
+      <div class="footer-links"><h4>Company</h4><a href="about.html">About</a><a href="work.html">Work</a><a href="blog.html">Blog</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+      <div class="footer-links"><h4>Legal</h4><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+    <div class="footer-bottom"><p class="footer-copyright">2026 Calvex Studio. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

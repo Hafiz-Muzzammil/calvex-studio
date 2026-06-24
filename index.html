@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calvex Studio — Digital Solutions for Growing Businesses</title>
+  <meta name="description" content="Calvex Studio helps startups and growing businesses build scalable websites, improve visibility, and automate operations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="noise-overlay">
+
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-logo">CALVEX STUDIO</div>
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav nav-transparent">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><svg class="logo-icon" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle; margin-right: 10px; filter: drop-shadow(0 2px 8px rgba(99,102,241,0.35));"><path d="M16 2L30 10V22L16 30L2 22V10L16 2Z" fill="url(#logo-grad-1)" fill-opacity="0.15" stroke="url(#logo-grad-1)" stroke-width="2" stroke-linejoin="round"/><path d="M16 8L24 12.5V21.5L16 26L8 21.5V12.5L16 8Z" fill="url(#logo-grad-2)" stroke="url(#logo-grad-2)" stroke-width="1.5" stroke-linejoin="round"/><defs><linearGradient id="logo-grad-1" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="logo-grad-2" x1="8" y1="8" x2="24" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs></svg><span>CALVEX STUDIO</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/services.html">Services</a>
+        <a href="pages/work.html">Work</a>
+        <a href="pages/pricing.html">Pricing</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/blog.html">Blog</a>
+      </div>
+      <a href="pages/contact.html" class="btn btn-primary btn-small nav-cta">Book a Call</a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-overlay" id="mobile-overlay">
+    <a href="index.html">Home</a>
+    <a href="pages/services.html">Services</a>
+    <a href="pages/work.html">Work</a>
+    <a href="pages/pricing.html">Pricing</a>
+    <a href="pages/about.html">About</a>
+    <a href="pages/blog.html">Blog</a>
+    <a href="pages/contact.html">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg">
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <div class="reveal">
+        <span style="display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:100px;background:rgba(99,102,241,0.08);border:1px solid rgba(99,102,241,0.15);color:var(--accent-light);font-size:0.75rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:28px;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Digital Solutions for Growing Businesses
+        </span>
+      </div>
+      <h1 class="text-display reveal" style="color:var(--text-primary);margin-top:8px;">
+        We Build <span class="text-gradient">Digital Systems</span><br>That Drive Real Growth
+      </h1>
+      <p class="text-body-lg reveal reveal-delay-1" style="max-width:580px;margin:20px auto 0;">
+        Websites, marketing, and automation — designed for startups and businesses ready to scale online.
+      </p>
+      <div style="display:flex;gap:14px;justify-content:center;margin-top:36px;flex-wrap:wrap;" class="reveal reveal-delay-2">
+        <a href="pages/contact.html" class="btn btn-primary">Get Started</a>
+        <a href="pages/work.html" class="btn btn-secondary">View Our Work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">Our Services</p>
+        <h2 class="text-h2" style="color:var(--text-primary);">Everything You Need to Grow Online</h2>
+        <p class="text-body-lg" style="margin-top:14px;">We provide end-to-end digital services — from building your presence to driving measurable results.</p>
+      </div>
+
+      <div style="margin-top:56px;display:flex;flex-direction:column;gap:48px;">
+        <!-- Group 1: Web & Development -->
+        <div class="reveal">
+          <h3 class="text-h3" style="color:var(--text-primary);margin-bottom:20px;display:flex;align-items:center;gap:10px;">
+            <span style="width:32px;height:32px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            Web & Development
+          </h3>
+          <div class="grid-3">
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">Web Development</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Custom, responsive websites built for performance and conversions. From landing pages to full business sites.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">App Development</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Native and cross-platform mobile apps designed for user engagement and business growth.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">SaaS Development</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">End-to-end SaaS product development — from MVP to scalable platform with cloud architecture.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 2: Marketing & Growth -->
+        <div class="reveal reveal-delay-1">
+          <h3 class="text-h3" style="color:var(--text-primary);margin-bottom:20px;display:flex;align-items:center;gap:10px;">
+            <span style="width:32px;height:32px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            Marketing & Growth
+          </h3>
+          <div class="grid-3">
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">SEO Services</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Data-driven SEO strategies to improve your search visibility and attract qualified organic traffic.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">Paid Advertising</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Performance-focused ad campaigns across Google, Meta, and LinkedIn optimized for your ROI.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">Lead Generation</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Systematic lead generation strategies that fill your pipeline with qualified prospects.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 3: Automation & AI -->
+        <div class="reveal reveal-delay-2">
+          <h3 class="text-h3" style="color:var(--text-primary);margin-bottom:20px;display:flex;align-items:center;gap:10px;">
+            <span style="width:32px;height:32px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 2a10 10 0 0 1 10 10"/></svg>
+            </span>
+            Automation & AI Solutions
+          </h3>
+          <div class="grid-3">
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h20"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">AI Automation</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Smart workflow automation that reduces manual work and improves operational efficiency.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">AI Chatbots</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Intelligent chat assistants for customer support, lead qualification, and engagement.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">CRM Automation</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Automated CRM workflows for better customer management and sales pipeline efficiency.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 4: Branding & Design -->
+        <div class="reveal reveal-delay-3">
+          <h3 class="text-h3" style="color:var(--text-primary);margin-bottom:20px;display:flex;align-items:center;gap:10px;">
+            <span style="width:32px;height:32px;background:rgba(99,102,241,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+            </span>
+            Branding & Design
+          </h3>
+          <div class="grid-3">
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="m4.93 19.07 2.83-2.83"/><path d="m16.24 7.76 2.83-2.83"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">Branding</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Strategic brand identity design — logos, visual systems, and brand guidelines that connect.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+              <h4 class="text-h3" style="color:var(--text-primary);margin-top:16px;">Ecommerce</h4>
+              <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Online store design and development with optimized checkout flows and product experiences.</p>
+            </div>
+            <div class="service-card" style="visibility:hidden;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section bg-primary">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">Industries</p>
+        <h2 class="text-h2" style="color:var(--text-primary);">Who We Work With</h2>
+        <p class="text-body-lg" style="margin-top:14px;">We serve businesses across industries — each with tailored strategies.</p>
+      </div>
+      <div class="grid-4" style="margin-top:48px;">
+        <div class="industry-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">SaaS & Startups</span>
+        </div>
+        <div class="industry-item reveal reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Ecommerce</span>
+        </div>
+        <div class="industry-item reveal reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Local Businesses</span>
+        </div>
+        <div class="industry-item reveal reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Service Providers</span>
+        </div>
+        <div class="industry-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 12h.01"/><path d="M7 12h.01"/><path d="M17 12h.01"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Finance</span>
+        </div>
+        <div class="industry-item reveal reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Healthcare</span>
+        </div>
+        <div class="industry-item reveal reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Education</span>
+        </div>
+        <div class="industry-item reveal reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+          <span style="font-weight:500;font-size:0.9375rem;color:var(--text-primary);">Agencies</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;" class="reveal">
+        <div>
+          <p class="text-label" style="margin-bottom:12px;">Portfolio</p>
+          <h2 class="text-h2" style="color:var(--text-primary);">Recent Work</h2>
+        </div>
+        <a href="pages/work.html" class="link-arrow">View all projects &rarr;</a>
+      </div>
+
+      <div class="grid-2" style="margin-top:40px;">
+        <div class="project-card reveal">
+          <img src="images/project-aura.jpg" alt="Aura Finance">
+          <div class="project-overlay">
+            <span class="tag">Web Development</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Aura Finance</h3>
+            <p class="text-small" style="margin-top:4px;">Fintech platform redesign</p>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-1">
+          <img src="images/project-kinetic.jpg" alt="Kinetic Commerce">
+          <div class="project-overlay">
+            <span class="tag">Ecommerce</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Kinetic Commerce</h3>
+            <p class="text-small" style="margin-top:4px;">Full ecommerce build</p>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <img src="images/project-vertex.jpg" alt="Vertex Health">
+          <div class="project-overlay">
+            <span class="tag">SEO & Marketing</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Vertex Health</h3>
+            <p class="text-small" style="margin-top:4px;">Healthcare workflow system</p>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-1">
+          <img src="images/project-summit.jpg" alt="Summit Learning">
+          <div class="project-overlay">
+            <span class="tag">Web & Branding</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Summit Learning</h3>
+            <p class="text-small" style="margin-top:4px;">EdTech platform build</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section bg-primary">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">How We Work</p>
+        <h2 class="text-h2" style="color:var(--text-primary);">A Simple, Proven Process</h2>
+        <p class="text-body-lg" style="margin-top:14px;">Clear steps from first conversation to launch and beyond.</p>
+      </div>
+      <div class="process-grid" style="margin-top:48px;">
+        <div class="process-card reveal">
+          <p class="process-number">01</p>
+          <h3 class="text-h3" style="color:var(--text-primary);">Discovery</h3>
+          <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">We understand your business, goals, audience, and competitive landscape before proposing solutions.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-1">
+          <p class="process-number">02</p>
+          <h3 class="text-h3" style="color:var(--text-primary);">Strategy</h3>
+          <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">We create a clear roadmap with defined milestones, deliverables, and measurable outcomes.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-2">
+          <p class="process-number">03</p>
+          <h3 class="text-h3" style="color:var(--text-primary);">Design & Build</h3>
+          <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">We design and develop with your feedback at every stage — no surprises at launch.</p>
+        </div>
+        <div class="process-card reveal">
+          <p class="process-number">04</p>
+          <h3 class="text-h3" style="color:var(--text-primary);">Launch</h3>
+          <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Thorough testing and optimized deployment to ensure everything works flawlessly from day one.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-1">
+          <p class="process-number">05</p>
+          <h3 class="text-h3" style="color:var(--text-primary);">Optimize</h3>
+          <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">Continuous improvement based on real data — performance, conversions, and user behavior.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-2">
+          <p class="process-number">06</p>
+          <h3 class="text-h3" style="color:var(--text-primary);">Scale</h3>
+          <p class="text-body" style="margin-top:8px;font-size:0.9375rem;">We help you grow with ongoing support, new features, and expanded marketing efforts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">Testimonials</p>
+        <h2 class="text-h2" style="color:var(--text-primary);">What Clients Say</h2>
+      </div>
+      <div class="testimonial-slider" style="margin-top:40px;">
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="text-body" style="color:var(--text-primary);font-style:italic;">"Calvex Studio delivered exactly what we needed — a clean, fast website that actually converts. The process was professional and communication was great throughout."</p>
+          <div class="divider" style="margin:18px 0;"></div>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img src="images/team-alex.jpg" alt="Sarah Chen" style="width:40px;height:40px;border-radius:50%;object-fit:cover;">
+            <div>
+              <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);">Jordan Kim</p>
+              <p class="text-small">CEO, Aura Finance</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="stars">
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="text-body" style="color:var(--text-primary);font-style:italic;">"Working with Calvex Studio felt different — they actually understood our business goals. Our online orders increased significantly after the new site launched."</p>
+          <div class="divider" style="margin:18px 0;"></div>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img src="images/team-sam.jpg" alt="Marcus Webb" style="width:40px;height:40px;border-radius:50%;object-fit:cover;">
+            <div>
+              <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);">Marcus Webb</p>
+              <p class="text-small">Founder, Kinetic Commerce</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="stars">
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="text-body" style="color:var(--text-primary);font-style:italic;">"The SEO work Calvex Studio did for us brought consistent organic traffic within a few months. Their approach is practical and results-oriented. Highly recommend."</p>
+          <div class="divider" style="margin:18px 0;"></div>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img src="images/team-maya.jpg" alt="Dr. Elena Voss" style="width:40px;height:40px;border-radius:50%;object-fit:cover;">
+            <div>
+              <p style="font-weight:600;font-size:0.875rem;color:var(--text-primary);">Dr. Elena Voss</p>
+              <p class="text-small">Director, Vertex Health</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-nav">
+        <button class="slider-nav-btn" id="slider-prev" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="slider-nav-btn" id="slider-next" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Preview -->
+  <section class="section bg-primary">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">Pricing</p>
+        <h2 class="text-h2" style="color:var(--text-primary);">Simple, Transparent Plans</h2>
+        <p class="text-body-lg" style="margin-top:14px;">No hidden fees. Choose a plan that fits your stage, or ask about custom solutions.</p>
+      </div>
+      <div class="grid-3" style="margin-top:48px;">
+        <div class="pricing-card reveal reveal-delay-1">
+          <h3 class="text-h3" style="color:var(--text-primary);">Starter</h3>
+          <div style="margin-top:14px;">
+            <span style="font-size:0.875rem;color:var(--text-muted);">Starting from</span>
+            <div style="display:flex;align-items:baseline;gap:6px;margin-top:4px;">
+              <span style="font-family:var(--font-mono);font-size:2.25rem;font-weight:400;color:var(--text-primary);">$199</span>
+              <span class="text-small">– $499</span>
+            </div>
+          </div>
+          <p class="text-body" style="margin-top:12px;font-size:0.9375rem;">For businesses getting started online. Basic websites and essential setup.</p>
+          <div class="divider" style="margin:20px 0;"></div>
+          <ul class="pricing-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Landing page or basic site</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Mobile responsive</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Basic SEO setup</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Contact form integration</li>
+          </ul>
+          <a href="pages/contact.html" class="btn btn-secondary" style="width:100%;margin-top:24px;">Get Started</a>
+        </div>
+
+        <div class="pricing-card featured reveal reveal-delay-2">
+          <span class="pricing-badge">Most Popular</span>
+          <h3 class="text-h3" style="color:var(--text-primary);">Growth</h3>
+          <div style="margin-top:14px;">
+            <span style="font-size:0.875rem;color:var(--text-muted);">Starting from</span>
+            <div style="display:flex;align-items:baseline;gap:6px;margin-top:4px;">
+              <span style="font-family:var(--font-mono);font-size:2.25rem;font-weight:400;color:var(--text-primary);">$500</span>
+              <span class="text-small">– $1,200</span>
+            </div>
+          </div>
+          <p class="text-body" style="margin-top:12px;font-size:0.9375rem;">For businesses ready to grow. Full websites + marketing + branding.</p>
+          <div class="divider" style="margin:20px 0;"></div>
+          <ul class="pricing-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Everything in Starter</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Full business website</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>SEO optimization</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Branding package</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Monthly reporting</li>
+          </ul>
+          <a href="pages/contact.html" class="btn btn-primary" style="width:100%;margin-top:24px;">Get Started</a>
+        </div>
+
+        <div class="pricing-card reveal reveal-delay-3">
+          <h3 class="text-h3" style="color:var(--text-primary);">Premium</h3>
+          <div style="margin-top:14px;">
+            <span style="font-size:0.875rem;color:var(--text-muted);">Starting from</span>
+            <div style="display:flex;align-items:baseline;gap:6px;margin-top:4px;">
+              <span style="font-family:var(--font-mono);font-size:2.25rem;font-weight:400;color:var(--text-primary);">$1,200</span>
+              <span class="text-small">– $3,000</span>
+            </div>
+          </div>
+          <p class="text-body" style="margin-top:12px;font-size:0.9375rem;">Full-service digital package for businesses that want it all done right.</p>
+          <div class="divider" style="margin:20px 0;"></div>
+          <ul class="pricing-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Everything in Growth</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Advanced automation</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Paid ad campaigns</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Priority support</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Custom solutions available</li>
+          </ul>
+          <a href="pages/contact.html" class="btn btn-secondary" style="width:100%;margin-top:24px;">Contact Us</a>
+        </div>
+      </div>
+      <p class="text-small" style="text-align:center;margin-top:28px;color:var(--text-muted);">
+        All plans include a discovery call, clear project scope, and post-launch support. <a href="pages/pricing.html" style="color:var(--accent-light);">View full details &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Blog Preview -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;" class="reveal">
+        <div>
+          <p class="text-label" style="margin-bottom:12px;">From the Blog</p>
+          <h2 class="text-h2" style="color:var(--text-primary);">Latest Insights</h2>
+        </div>
+        <a href="pages/blog.html" class="link-arrow">View all posts &rarr;</a>
+      </div>
+      <div class="grid-3" style="margin-top:40px;">
+        <a href="pages/blog-post.html" class="blog-card reveal" style="display:block;">
+          <div class="blog-card-img"><img src="images/blog-seo-2025.jpg" alt="SEO 2025"></div>
+          <div class="blog-card-content">
+            <span class="tag">SEO</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">How AI is Changing SEO in 2025</h3>
+            <p class="text-body" style="margin-top:8px;font-size:0.875rem;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">What actually works for search visibility now — and what doesn't anymore.</p>
+            <span class="link-arrow" style="margin-top:14px;font-size:0.8125rem;">Read more &rarr;</span>
+          </div>
+        </a>
+        <a href="pages/blog-website-conversion.html" class="blog-card reveal reveal-delay-1" style="display:block;">
+          <div class="blog-card-img"><img src="images/blog-website-conversion.jpg" alt="Conversions"></div>
+          <div class="blog-card-content">
+            <span class="tag">Web Design</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Why Most Business Sites Don't Convert</h3>
+            <p class="text-body" style="margin-top:8px;font-size:0.875rem;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Common mistakes and how to fix them without a complete rebuild.</p>
+            <span class="link-arrow" style="margin-top:14px;font-size:0.8125rem;">Read more &rarr;</span>
+          </div>
+        </a>
+        <a href="pages/blog-ai-agents.html" class="blog-card reveal reveal-delay-2" style="display:block;">
+          <div class="blog-card-img"><img src="images/blog-ai-agents.jpg" alt="AI Automation"></div>
+          <div class="blog-card-content">
+            <span class="tag">AI</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Practical AI Automation for Small Business</h3>
+            <p class="text-body" style="margin-top:8px;font-size:0.875rem;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Real ways to use AI to save time and improve customer experience.</p>
+            <span class="link-arrow" style="margin-top:14px;font-size:0.8125rem;">Read more &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section bg-primary">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="text-label" style="margin-bottom:12px;">FAQ</p>
+        <h2 class="text-h2" style="color:var(--text-primary);">Common Questions</h2>
+      </div>
+      <div class="accordion" style="max-width:700px;margin:40px auto 0;">
+        <div class="accordion-item reveal">
+          <button class="accordion-header"><h3>How quickly can we get started?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">Most projects begin within 5-7 business days after our initial discovery call and agreement.</div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-1">
+          <button class="accordion-header"><h3>Do you work with international clients?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">Yes. We work with clients globally and use async-friendly tools for smooth collaboration across time zones.</div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-2">
+          <button class="accordion-header"><h3>What's included in the support?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">All plans include post-launch support for bug fixes and minor adjustments. Growth and Premium plans include ongoing optimization and priority response.</div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-3">
+          <button class="accordion-header"><h3>Can I upgrade my plan later?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">Absolutely. You can upgrade anytime as your business grows. We'll adjust the scope and pricing accordingly.</div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-4">
+          <button class="accordion-header"><h3>Do you offer custom solutions?</h3><svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="accordion-body"><div class="accordion-content">Yes. If your needs don't fit our standard plans, we'll create a custom proposal tailored to your requirements.</div></div>
+        </div>
+      </div>
+      <p class="text-small" style="text-align:center;margin-top:24px;">
+        Have more questions? <a href="pages/contact.html" style="color:var(--accent-light);">Get in touch &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section bg-secondary">
+    <div class="cta-glow"></div>
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="section-header reveal">
+        <h2 class="text-h1" style="color:var(--text-primary);">Ready to Build Your Digital Presence?</h2>
+        <p class="text-body-lg" style="margin-top:16px;">Let's discuss how we can help you grow. No pressure, just a practical conversation.</p>
+        <div style="display:flex;gap:14px;justify-content:center;margin-top:36px;flex-wrap:wrap;">
+          <a href="pages/contact.html" class="btn btn-primary">Book a Free Call</a>
+          <a href="pages/pricing.html" class="btn btn-secondary">View Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">CALVEX STUDIO</p>
+        <p class="footer-tagline">Digital solutions for growing businesses</p>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <a href="pages/services.html">Web Development</a>
+        <a href="pages/services.html">SEO</a>
+        <a href="pages/services.html">AI Automation</a>
+        <a href="pages/services.html">Branding</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="pages/about.html">About</a>
+        <a href="pages/work.html">Work</a>
+        <a href="pages/blog.html">Blog</a>
+        <a href="pages/pricing.html">Pricing</a>
+        <a href="pages/contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <a href="pages/privacy.html">Privacy</a>
+        <a href="pages/terms.html">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">2026 Calvex Studio. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

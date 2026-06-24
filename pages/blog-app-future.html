@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web App vs Mobile App: What to Choose — Calvex Studio Blog</title>
+  <meta name="description" content="A practical guide to deciding whether your business needs a native mobile app, a web app, or a Progressive Web App (PWA) in 2025 based on features, budget, and audience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="noise-overlay">
+  <div id="loading-screen" class="loading-screen"><div class="loading-logo">CALVEX STUDIO</div><div class="loading-bar"><div class="loading-bar-fill"></div></div></div>
+
+  <nav id="main-nav" class="nav nav-transparent">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo"><svg class="logo-icon" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle; margin-right: 10px; filter: drop-shadow(0 2px 8px rgba(99,102,241,0.35));"><path d="M16 2L30 10V22L16 30L2 22V10L16 2Z" fill="url(#logo-grad-1)" fill-opacity="0.15" stroke="url(#logo-grad-1)" stroke-width="2" stroke-linejoin="round"/><path d="M16 8L24 12.5V21.5L16 26L8 21.5V12.5L16 8Z" fill="url(#logo-grad-2)" stroke="url(#logo-grad-2)" stroke-width="1.5" stroke-linejoin="round"/><defs><linearGradient id="logo-grad-1" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="logo-grad-2" x1="8" y1="8" x2="24" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs></svg><span>CALVEX STUDIO</span></a>
+      <div class="nav-links">
+        <a href="../index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="blog.html" class="active">Blog</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary btn-small nav-cta">Book a Call</a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-overlay" id="mobile-overlay">
+    <a href="../index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </div>
+
+  <!-- Article Header -->
+  <section style="background:var(--bg-primary);padding-top:calc(var(--nav-height) + 48px);padding-bottom:48px;">
+    <div class="container-narrow">
+      <span class="tag reveal">Development</span>
+      <h1 class="text-h1 reveal reveal-delay-1" style="color:var(--text-primary);margin-top:14px;">Web App vs Mobile App: What to Choose</h1>
+      <div class="reveal reveal-delay-2" style="display:flex;align-items:center;gap:12px;margin-top:20px;">
+        <img src="../images/team-ali.png" alt="Ali Hassan" style="width:32px;height:32px;border-radius:50%;object-fit:cover;">
+        <span class="text-small">Ali Hassan &middot; March 15, 2025 &middot; 8 min read</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article Body -->
+  <section class="section bg-secondary">
+    <div class="container-narrow">
+      <div class="reveal">
+        <img src="../images/blog-app-future.jpg" alt="Web application development vs mobile app development" style="width:100%;border-radius:var(--radius-md);margin-bottom:32px;">
+
+        <p class="text-body" style="line-height:1.8;">"We need an app." It's one of the most common statements we hear during initial client consultations at Calvex Studio. But when we dig deeper into <em>why</em> they need an app, the answer is often "because our competitors have one," or "because that's what businesses do."</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;">Building a native mobile app for iOS and Android is a significant investment, often costing tens or hundreds of thousands of dollars. Before committing that kind of capital, it's crucial to understand the difference between web apps, native mobile apps, and Progressive Web Apps (PWAs) — and which one actually aligns with your business goals.</p>
+
+        <h2 class="text-h2" style="color:var(--text-primary);margin-top:48px;">The Native Mobile App: Powerful but Expensive</h2>
+        <p class="text-body" style="margin-top:14px;line-height:1.8;">Native apps are built specifically for a platform (Swift/Objective-C for iOS, Kotlin/Java for Android). You download them from the App Store or Google Play Store.</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;"><strong style="color:var(--text-primary);">The Pros:</strong></p>
+        <ul style="margin-top:10px;padding-left:20px;list-style:disc;color:var(--text-secondary);">
+          <li style="margin-bottom:10px;line-height:1.7;">Unmatched performance and smooth animations.</li>
+          <li style="margin-bottom:10px;line-height:1.7;">Deep integration with device hardware (camera, GPS, Bluetooth, accelerometer).</li>
+          <li style="margin-bottom:10px;line-height:1.7;">Rich push notifications and offline capabilities.</li>
+          <li style="margin-bottom:10px;line-height:1.7;">A permanent presence on the user's home screen.</li>
+        </ul>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;"><strong style="color:var(--text-primary);">The Cons:</strong></p>
+        <ul style="margin-top:10px;padding-left:20px;list-style:disc;color:var(--text-secondary);">
+          <li style="margin-bottom:10px;line-height:1.7;">Highest development and maintenance costs (you effectively have to build and maintain two separate codebases, even with cross-platform tools like React Native or Flutter).</li>
+          <li style="margin-bottom:10px;line-height:1.7;">The "App Store Tax" (Apple and Google take a 15-30% cut of digital transactions).</li>
+          <li style="margin-bottom:10px;line-height:1.7;">High friction for acquisition: users have to find your app, download it, and install it. App fatigue is real; getting a user to download a new app is incredibly difficult in 2025.</li>
+        </ul>
+
+        <h2 class="text-h2" style="color:var(--text-primary);margin-top:48px;">The Web App: Accessible and Cost-Effective</h2>
+        <p class="text-body" style="margin-top:14px;line-height:1.8;">A web app is essentially a website that is highly interactive and functional, built with technologies like React, Vue, or Next.js. Users access it via their web browser.</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;"><strong style="color:var(--text-primary);">The Pros:</strong></p>
+        <ul style="margin-top:10px;padding-left:20px;list-style:disc;color:var(--text-secondary);">
+          <li style="margin-bottom:10px;line-height:1.7;">Zero friction: users just click a link and they're using your product.</li>
+          <li style="margin-bottom:10px;line-height:1.7;">One codebase that works on desktops, tablets, and phones.</li>
+          <li style="margin-bottom:10px;line-height:1.7;">SEO benefits: web apps can be crawled by Google, bringing in organic traffic.</li>
+          <li style="margin-bottom:10px;line-height:1.7;">Immediate updates: you push a code change, and every user instantly has the latest version without waiting for app store approval.</li>
+        </ul>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;"><strong style="color:var(--text-primary);">The Cons:</strong></p>
+        <ul style="margin-top:10px;padding-left:20px;list-style:disc;color:var(--text-secondary);">
+          <li style="margin-bottom:10px;line-height:1.7;">Requires an internet connection.</li>
+          <li style="margin-bottom:10px;line-height:1.7;">Limited access to device hardware (though this is improving rapidly).</li>
+          <li style="margin-bottom:10px;line-height:1.7;">Can feel slightly less responsive than native apps for highly complex interfaces or heavy animations.</li>
+        </ul>
+
+        <h2 class="text-h2" style="color:var(--text-primary);margin-top:48px;">The Middle Ground: Progressive Web Apps (PWAs)</h2>
+        <p class="text-body" style="margin-top:14px;line-height:1.8;">A PWA is a web app that uses modern web capabilities to deliver an app-like experience. Users can "install" a PWA directly from their browser onto their home screen without going through an app store.</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;">PWAs can work offline, send push notifications (on supported devices), and feel remarkably native. For 80% of businesses, a PWA is the sweet spot. You get the discoverability and lower development costs of the web, with the user experience of a native app.</p>
+
+        <h2 class="text-h2" style="color:var(--text-primary);margin-top:48px;">How to Decide: The Litmus Test</h2>
+        <p class="text-body" style="margin-top:14px;line-height:1.8;">If you're unsure which route to take, ask yourself these three questions:</p>
+
+        <div style="border-left:3px solid var(--accent);padding-left:20px;margin:32px 0;">
+          <p class="text-body" style="color:var(--text-primary);font-style:italic;">"Does your core value proposition rely on heavy background processing, advanced Bluetooth/hardware integration, or complex 3D rendering (like a high-end game)?"</p>
+        </div>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;">If the answer is <strong style="color:var(--text-primary);">Yes</strong>, you likely need a Native Mobile App.</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;">If the answer is <strong style="color:var(--text-primary);">No</strong> (e.g., your app is for e-commerce, content delivery, SaaS dashboards, booking services, or internal business tools), you should strongly consider a Web App or PWA.</p>
+
+        <h2 class="text-h2" style="color:var(--text-primary);margin-top:48px;">The Calvex Studio Recommendation</h2>
+        <p class="text-body" style="margin-top:14px;line-height:1.8;">For most startups and mid-sized businesses, we recommend a "Web-First" approach. Build a robust, mobile-optimized Web App or PWA first. This allows you to validate your idea, generate revenue, and acquire users without the friction of app store downloads.</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;">Once you have a large, highly engaged user base that is demanding native features (like better offline support or persistent login), <em>then</em> you can justify the investment in a native mobile app.</p>
+
+        <p class="text-body" style="margin-top:16px;line-height:1.8;">Are you planning your next digital product? <a href="contact.html" style="color:var(--accent-light);text-decoration:underline;">Let's discuss</a> which architecture makes the most sense for your business goals and budget.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Posts -->
+  <section class="section bg-primary">
+    <div class="container">
+      <h2 class="text-h2 reveal" style="color:var(--text-primary);">Continue Reading</h2>
+      <div class="grid-3" style="margin-top:28px;">
+        <a href="blog-brand-ai.html" class="blog-card reveal" style="display:block;">
+          <div class="blog-card-img"><img src="../images/blog-brand-ai.jpg" alt="Brand Identity"></div>
+          <div class="blog-card-content">
+            <span class="tag">Branding</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Building a Brand That People Remember</h3>
+            <span class="link-arrow" style="margin-top:12px;font-size:0.8125rem;">Read more &rarr;</span>
+          </div>
+        </a>
+        <a href="blog-post.html" class="blog-card reveal reveal-delay-1" style="display:block;">
+          <div class="blog-card-img"><img src="../images/blog-seo-2025.jpg" alt="SEO Strategy"></div>
+          <div class="blog-card-content">
+            <span class="tag">SEO</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">How AI is Changing SEO in 2025</h3>
+            <span class="link-arrow" style="margin-top:12px;font-size:0.8125rem;">Read more &rarr;</span>
+          </div>
+        </a>
+        <a href="blog-website-conversion.html" class="blog-card reveal reveal-delay-2" style="display:block;">
+          <div class="blog-card-img"><img src="../images/blog-website-conversion.jpg" alt="Website Conversions"></div>
+          <div class="blog-card-content">
+            <span class="tag">Web Design</span>
+            <h3 class="text-h3" style="color:var(--text-primary);margin-top:10px;">Why Most Business Sites Don't Convert</h3>
+            <span class="link-arrow" style="margin-top:12px;font-size:0.8125rem;">Read more &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><p class="footer-brand">CALVEX STUDIO</p><p class="footer-tagline">Digital solutions for growing businesses</p></div>
+      <div class="footer-links"><h4>Services</h4><a href="services.html">Web Dev</a><a href="services.html">SEO</a><a href="services.html">AI Automation</a><a href="services.html">Branding</a></div>
+      <div class="footer-links"><h4>Company</h4><a href="about.html">About</a><a href="work.html">Work</a><a href="blog.html">Blog</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+      <div class="footer-links"><h4>Legal</h4><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+    <div class="footer-bottom"><p class="footer-copyright">2026 Calvex Studio. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
